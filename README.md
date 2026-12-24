@@ -58,6 +58,12 @@ Release builds are packaged without a console window. Debug builds include conso
 
 GitHub Actions builds both configurations for every push and pull request. Tagging `v*` creates a GitHub release containing standalone EXE and MSI installers.
 
+## Windows Security and Installer Notes
+
+The EXE and MSI include the Aether Explorer application icon. The public release is not currently digitally signed with a code-signing certificate. Windows SmartScreen may therefore show **Windows protected your PC** or publisher-unknown warnings, especially on the first download. Open **More info** and then **Run anyway** only if you obtained the package from the official Aether Explorer GitHub releases page.
+
+A certificate from a trusted code-signing provider is required to remove publisher warnings and establish SmartScreen reputation consistently. MSI and EXE contents should be virus-scanned and rebuilt from source for security-sensitive environments.
+
 ## Project Structure
 
 ```text

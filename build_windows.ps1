@@ -9,12 +9,17 @@ python -m pip install -r requirements.txt
 
 $name = if ($Configuration -eq "Debug") { "AetherExplorer-Debug" } else { "AetherExplorer" }
 $consoleOption = if ($Configuration -eq "Debug") { "--console" } else { "--noconsole" }
+$icon = Join-Path $PSScriptRoot "resources\icons\AetherExplorer.ico"
+if (-not (Test-Path -LiteralPath $icon)) {
+    throw "Application icon not found: $icon"
+}
 
 python -m PyInstaller `
     --clean `
     --noconfirm `
     --onefile `
     --name $name `
+    --icon $icon `
     $consoleOption `
     main.py
 

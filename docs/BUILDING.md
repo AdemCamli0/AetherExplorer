@@ -33,6 +33,8 @@ Both commands create two Release files in `dist/`:
 - `AetherExplorer.exe` or `AetherExplorer-Debug.exe`
 - `AetherExplorer.msi` or `AetherExplorer-Debug.msi`
 
+The Windows executable icon is loaded from `resources/icons/AetherExplorer.ico` by PyInstaller.
+
 ## GitHub Actions
 
 Every push to `main` and every pull request builds both configurations. A pushed `v*` tag builds the Release package and creates a GitHub Release with the EXE and MSI attached.
