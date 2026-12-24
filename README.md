@@ -44,6 +44,20 @@ python main.py
 python -m pytest -q
 ```
 
+## Build
+
+Build a Windows executable locally:
+
+```powershell
+python -m pip install -r requirements.txt
+.\build_windows.ps1 -Configuration Release
+.\build_windows.ps1 -Configuration Debug
+```
+
+Release builds are packaged without a console window. Debug builds include console output for troubleshooting.
+
+GitHub Actions builds both configurations for every push and pull request. Tagging `v*` creates a GitHub release containing the Release ZIP.
+
 ## Project Structure
 
 ```text
@@ -83,6 +97,7 @@ See [Privacy and Data Handling](docs/PRIVACY.md) for details.
 - [Privacy and Data Handling](docs/PRIVACY.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
+- [Building Windows Packages](docs/BUILDING.md)
 
 ## Screenshots
 

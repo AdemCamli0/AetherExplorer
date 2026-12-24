@@ -1,0 +1,35 @@
+# Building Windows Packages
+
+## Requirements
+
+- Windows 10 or Windows 11
+- Python 3.11 or newer
+- PowerShell
+
+Install dependencies:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+## Debug Build
+
+```powershell
+.\build_windows.ps1 -Configuration Debug
+```
+
+The Debug package includes a console window and writes diagnostic output to the console.
+
+## Release Build
+
+```powershell
+.\build_windows.ps1 -Configuration Release
+```
+
+The Release package runs without a console window and is suitable for GitHub releases.
+
+Both commands create a ZIP archive in `dist/`.
+
+## GitHub Actions
+
+Every push to `main` and every pull request builds both configurations. A pushed `v*` tag builds the Release package and creates a GitHub Release with the ZIP attached.
