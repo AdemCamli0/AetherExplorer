@@ -1,0 +1,93 @@
+# Aether Explorer
+
+Aether Explorer is a Windows desktop storage and file-management application built with Python and PySide6. It provides disk overview, file-system analysis, installed application discovery, large-file scanning, preview-first organization, and reversible move history.
+
+## Highlights
+
+- Disk discovery with capacity, free-space, and usage information
+- Dashboard storage categories and searchable category file lists
+- Recursive folder analysis with cancellation and inaccessible-path reporting
+- Clickable Windows breadcrumb navigation for drive, folder, and file traversal
+- Streaming large-file scans across multiple drives
+- Windows Registry application discovery and size estimation
+- Preview-first file organization with conflict-safe renaming
+- SQLite-backed settings, operation history, and scan cache
+- Separate dark and light themes with persistent preferences
+
+## Requirements
+
+- Windows 10 or Windows 11
+- Python 3.11 or newer
+- Packages listed in `requirements.txt`
+
+## Installation
+
+```powershell
+git clone <repository-url>
+cd AetherExplorer
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip install pytest
+```
+
+## Run
+
+```powershell
+python main.py
+```
+
+## Test
+
+```powershell
+python -m pytest -q
+```
+
+## Project Structure
+
+```text
+app/       Application configuration, database, icon, and theme definitions
+core/      Read-only scanning and file-operation logic
+workers/   Qt background workers for long-running operations
+ui/        Windows, pages, dialogs, and reusable widgets
+tests/     Automated unit and UI regression tests
+resources/ Application resources
+docs/      Architecture and privacy documentation
+```
+
+## Data and Privacy
+
+Aether Explorer stores application preferences and operation history locally under:
+
+```text
+%LOCALAPPDATA%\AetherExplorer\
+```
+
+This may include selected settings and absolute filesystem paths recorded by file operations. Scanned file contents are not uploaded or transmitted by the application. Registry discovery and file-system scans run locally. Before sharing a database or history export, remove local paths and operation records because they are user-specific data.
+
+See [Privacy and Data Handling](docs/PRIVACY.md) for details.
+
+## Safety
+
+- Scans are read-only.
+- Long-running scans can be cancelled.
+- Symlinks and junctions are not followed as filesystem directories.
+- File organization requires confirmation before any move.
+- Existing destinations are never overwritten; conflicts use safe renamed destinations.
+- Undo only proceeds when source and destination conditions are valid.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Privacy and Data Handling](docs/PRIVACY.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+
+## Screenshots
+
+Screenshots can be placed in `docs/screenshots/` before a tagged release.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
