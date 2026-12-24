@@ -107,7 +107,19 @@ See [Privacy and Data Handling](docs/PRIVACY.md) for details.
 
 ## Screenshots
 
-Screenshots can be placed in `docs/screenshots/` before a tagged release.
+Representative interface screenshots with synthetic demo data:
+
+### Dashboard
+![Aether Explorer Dashboard](docs/screenshots/dashboard-dark.png)
+
+### Drives
+![Aether Explorer Drives](docs/screenshots/drives-dark.png)
+
+### Applications
+![Aether Explorer Applications](docs/screenshots/applications-dark.png)
+
+### Light Theme Settings
+![Aether Explorer Light Theme Settings](docs/screenshots/settings-light.png)
 
 ## License
 
