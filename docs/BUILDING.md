@@ -28,8 +28,11 @@ The Debug package includes a console window and writes diagnostic output to the 
 
 The Release package runs without a console window and is suitable for GitHub releases.
 
-Both commands create a ZIP archive in `dist/`.
+Both commands create two Release files in `dist/`:
+
+- `AetherExplorer.exe` or `AetherExplorer-Debug.exe`
+- `AetherExplorer.msi` or `AetherExplorer-Debug.msi`
 
 ## GitHub Actions
 
-Every push to `main` and every pull request builds both configurations. A pushed `v*` tag builds the Release package and creates a GitHub Release with the ZIP attached.
+Every push to `main` and every pull request builds both configurations. A pushed `v*` tag builds the Release package and creates a GitHub Release with the EXE and MSI attached.

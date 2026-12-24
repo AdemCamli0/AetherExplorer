@@ -56,7 +56,7 @@ python -m pip install -r requirements.txt
 
 Release builds are packaged without a console window. Debug builds include console output for troubleshooting.
 
-GitHub Actions builds both configurations for every push and pull request. Tagging `v*` creates a GitHub release containing the Release ZIP.
+GitHub Actions builds both configurations for every push and pull request. Tagging `v*` creates a GitHub release containing standalone EXE and MSI installers.
 
 ## Project Structure
 

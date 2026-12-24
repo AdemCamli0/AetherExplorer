@@ -49,12 +49,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
         run: |
-          $zip = Get-Item "dist/AetherExplorer-Release.zip"
           $tag = $env:RELEASE_TAG
+          $assets = @(
+            (Get-Item "dist/AetherExplorer.exe").FullName
+            (Get-Item "dist/AetherExplorer.msi").FullName
+          )
+          gh release delete-asset $tag "AetherExplorer-Release.zip" --repo "${{ github.repository }}" --yes 2>$null
           if (gh release view $tag --repo "${{ github.repository }}") {
-            gh release upload $tag $zip.FullName --repo "${{ github.repository }}" --clobber
+            gh release upload $tag $assets --repo "${{ github.repository }}" --clobber
           } else {
-            gh release create $tag $zip.FullName `
+            gh release create $tag $assets `
               --repo "${{ github.repository }}" `
               --title "Aether Explorer $tag" `
               --generate-notes
