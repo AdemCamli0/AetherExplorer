@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/AdemCamli0/AetherExplorer/security/advisories/new
+    about: Report security vulnerabilities privately through GitHub Security Advisories.
+  - name: Aether Explorer documentation
+    url: https://github.com/AdemCamli0/AetherExplorer#readme
+    about: Read installation, usage, safety, and project documentation.

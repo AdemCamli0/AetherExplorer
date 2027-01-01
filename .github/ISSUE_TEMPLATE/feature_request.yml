@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a user-visible improvement or new capability.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the user problem first. Feature requests should explain the desired behavior and why it is useful.
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What task is difficult, slow, unsafe, or unavailable today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the expected UI, command, rule, or workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Describe other approaches or workarounds you considered.
+    validations:
+      required: false
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and data impact
+      description: Explain any filesystem, deletion, overwrite, registry, privacy, or performance implications.
+    validations:
+      required: true
