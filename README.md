@@ -107,6 +107,7 @@ See [Privacy and Data Handling](docs/PRIVACY.md) for details.
 - [Architecture](docs/ARCHITECTURE.md)
 - [Privacy and Data Handling](docs/PRIVACY.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Accessibility](ACCESSIBILITY.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
 - [Building Windows Packages](docs/BUILDING.md)
