@@ -1,12 +1,12 @@
 # Changelog
 
-## 1.0.0
+## 1.0.0 — Initial public release
 
 - Initial public release.
-- Added Windows disk discovery, capacity cards, and dashboard storage categories.
+- Added Windows disk discovery, disk usage analysis, capacity cards, and dashboard storage categories.
 - Added recursive drive/folder analysis, breadcrumbs, and treemap visualization.
 - Added installed Windows application discovery and size estimation.
-- Added streaming Large Files scans with logical and disk allocation sizes.
+- Added streaming large-file scans with logical and disk allocation sizes.
 - Added recursive Organizer scanning and organization modes for type, size, name, creation date/time, and move all to root.
 - Added Smart auto fallback: type, size, name, then year/month/day.
 - Added same-folder staging with safe restoration when staging fails.

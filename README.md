@@ -1,22 +1,32 @@
 # Aether Explorer
 
-Aether Explorer is a Windows desktop storage and file-management application built with Python and PySide6. It provides disk overview, file-system analysis, installed application discovery, large-file scanning, preview-first organization, and reversible move history.
+**Aether Explorer is a Windows file organizer and disk analysis app built with Python and PySide6.** It helps you analyze disk usage, find large files, inspect installed applications, and organize files safely with preview-first moves.
+
+Designed for Windows 10 and Windows 11, Aether Explorer combines storage analysis, large-file scanning, application discovery, and safe file organization in one desktop application.
 
 Current version: **1.0.0**
 
 ## Highlights
 
-- Disk discovery with capacity, free-space, and usage information
-- Dashboard storage categories and searchable category file lists
-- Recursive folder analysis with cancellation and inaccessible-path reporting
-- Clickable Windows breadcrumb navigation for drive, folder, and file traversal
-- Streaming large-file scans across multiple drives with logical and disk allocation sizes
-- Windows Registry application discovery and size estimation
-- Preview-first file organization with recursive source scanning and conflict-safe renaming
-- Smart auto organization with type, size, name, and date fallback
-- Organization modes for type, size, name, creation date/time, and move all to root
-- SQLite-backed settings, operation history, and scan cache
-- Separate dark and light themes with persistent preferences
+- Analyze Windows disk usage with drive capacity cards and storage categories.
+- Find large files across selected drives with streaming background scans.
+- Compare logical file size with Windows disk allocation size.
+- Inspect installed Windows applications and estimated installation sizes.
+- Browse folders recursively with breadcrumbs, tables, and treemap visualization.
+- Organize files safely with preview-first moves and conflict-safe renaming.
+- Use Smart auto fallback: type, size, name, then year/month/day.
+- Choose organization modes for type, size, name, creation date/time, or move all to root.
+- Keep settings and reversible move history in SQLite.
+- Use separate dark and light themes.
+
+## Download
+
+- [Download Aether Explorer v1.0.0](https://github.com/AdemCamli0/AetherExplorer/releases/tag/v1.0.0)
+- [Standalone Windows EXE](https://github.com/AdemCamli0/AetherExplorer/releases/download/v1.0.0/AetherExplorer.exe)
+- [Windows MSI installer](https://github.com/AdemCamli0/AetherExplorer/releases/download/v1.0.0/AetherExplorer.msi)
+- [SHA256 checksums](https://github.com/AdemCamli0/AetherExplorer/releases/download/v1.0.0/SHA256SUMS.txt)
+
+The public release is not digitally signed. Windows SmartScreen may show a publisher-unknown warning. Verify the SHA256 checksum and download from the official GitHub release page.
 
 ## Requirements
 
@@ -26,8 +36,10 @@ Current version: **1.0.0**
 
 ## Installation
 
+For source development:
+
 ```powershell
-git clone <repository-url>
+git clone https://github.com/AdemCamli0/AetherExplorer.git
 cd AetherExplorer
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
